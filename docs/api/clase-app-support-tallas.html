@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tallas | Raiders Paradise — Documentación del código</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><a href="index.html" class="marca"><img src="logo.png" alt="">Raiders Paradise <span>Documentación del código fuente · v2.0.0</span></a>
+<input type="search" id="filtro" placeholder="Filtrar clases…" aria-label="Filtrar clases"></header>
+<div class="layout"><nav id="nav"><h4>General</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="rutas.html">Rutas</a></li><li><a href="base-de-datos.html">Base de datos</a></li><li><a href="frontend.html">Vistas y JavaScript</a></li></ul><h4>Modelos</h4><ul><li><a href="clase-app-models-carrito.html">Carrito</a></li><li><a href="clase-app-models-categoria.html">Categoria</a></li><li><a href="clase-app-models-cliente.html">Cliente</a></li><li><a href="clase-app-models-detallecarrito.html">DetalleCarrito</a></li><li><a href="clase-app-models-detallepedido.html">DetallePedido</a></li><li><a href="clase-app-models-etiqueta.html">Etiqueta</a></li><li><a href="clase-app-models-factura.html">Factura</a></li><li><a href="clase-app-models-inventario.html">Inventario</a></li><li><a href="clase-app-models-marca.html">Marca</a></li><li><a href="clase-app-models-pedido.html">Pedido</a></li><li><a href="clase-app-models-pqr.html">Pqr</a></li><li><a href="clase-app-models-producto.html">Producto</a></li><li><a href="clase-app-models-productoimagen.html">ProductoImagen</a></li><li><a href="clase-app-models-productotalla.html">ProductoTalla</a></li><li><a href="clase-app-models-proveedor.html">Proveedor</a></li><li><a href="clase-app-models-reporte.html">Reporte</a></li><li><a href="clase-app-models-rol.html">Rol</a></li><li><a href="clase-app-models-usuario.html">Usuario</a></li></ul><h4>Servicios de negocio</h4><ul><li><a href="clase-app-services-pedidoservice.html">PedidoService</a></li><li><a href="clase-app-services-reporteservice.html">ReporteService</a></li></ul><h4>Controladores de la tienda</h4><ul><li><a href="clase-app-http-controllers-authcontroller.html">AuthController</a></li><li><a href="clase-app-http-controllers-carritocontroller.html">CarritoController</a></li><li><a href="clase-app-http-controllers-checkoutcontroller.html">CheckoutController</a></li><li><a href="clase-app-http-controllers-controller.html">Controller</a></li><li><a href="clase-app-http-controllers-cuentacontroller.html">CuentaController</a></li><li><a href="clase-app-http-controllers-pqrcontroller.html">PqrController</a></li><li><a href="clase-app-http-controllers-tiendacontroller.html">TiendaController</a></li></ul><h4>Controladores del panel</h4><ul><li><a href="clase-app-http-controllers-admin-clientecontroller.html">ClienteController</a></li><li><a href="clase-app-http-controllers-admin-dashboardcontroller.html">DashboardController</a></li><li><a href="clase-app-http-controllers-admin-inventariocontroller.html">InventarioController</a></li><li><a href="clase-app-http-controllers-admin-maestrocontroller.html">MaestroController</a></li><li><a href="clase-app-http-controllers-admin-pedidocontroller.html">PedidoController</a></li><li><a href="clase-app-http-controllers-admin-pqrcontroller.html">PqrController</a></li><li><a href="clase-app-http-controllers-admin-productocontroller.html">ProductoController</a></li><li><a href="clase-app-http-controllers-admin-reportecontroller.html">ReporteController</a></li><li><a href="clase-app-http-controllers-admin-usuariocontroller.html">UsuarioController</a></li></ul><h4>Middleware</h4><ul><li><a href="clase-app-http-middleware-ensurerol.html">EnsureRol</a></li></ul><h4>Soporte y proveedores</h4><ul><li><a href="clase-app-providers-appserviceprovider.html">AppServiceProvider</a></li><li><a href="clase-app-support-alertastock.html">AlertaStock</a></li><li><a href="clase-app-support-busqueda.html">Busqueda</a></li><li><a href="clase-app-support-catalogonuevo.html">CatalogoNuevo</a></li><li><a href="clase-app-support-formato.html">Formato</a></li><li><a href="clase-app-support-imagenoptimizada.html">ImagenOptimizada</a></li><li><a href="clase-app-support-tallas.html">Tallas</a></li></ul><h4>Seeders</h4><ul><li><a href="clase-database-seeders-catalogoseeder.html">CatalogoSeeder</a></li><li><a href="clase-database-seeders-databaseseeder.html">DatabaseSeeder</a></li><li><a href="clase-database-seeders-demoventasseeder.html">DemoVentasSeeder</a></li><li><a href="clase-database-seeders-rolseeder.html">RolSeeder</a></li><li><a href="clase-database-seeders-usuarioseeder.html">UsuarioSeeder</a></li></ul></nav><main><p class="ruta">app/Support/Tallas.php</p><h1>Tallas</h1><p class="ns">App\Support\Tallas</p><div class="resumen"><p>Define qué tallas maneja cada categoría y cómo repartir unidades entre ellas.</p></div><ul><li>Cascos, guantes, chaquetas, impermeables y botas: S, M, L y XL.</li><li>Accesorios (intercomunicadores, baúles, visores, Pinlock): talla única.</li></ul><h2>Constantes</h2><div class="miembro"><h3><code>TALLAS</code></h3><p>Tallas de ropa y protección, en orden de menor a mayor. */</p><pre>array (
+  0 =&gt; &#039;S&#039;,
+  1 =&gt; &#039;M&#039;,
+  2 =&gt; &#039;L&#039;,
+  3 =&gt; &#039;XL&#039;,
+)</pre></div><div class="miembro"><h3><code>UNICA</code></h3><p>Valor usado por los productos que no tienen talla. */</p><pre>&#039;Única&#039;</pre></div><div class="miembro"><h3><code>CATEGORIAS_SIN_TALLA</code></h3><p>Categorías cuyos productos no manejan talla. */</p><pre>array (
+  0 =&gt; &#039;Accesorios&#039;,
+)</pre></div><div class="miembro"><h3><code>GUIA</code></h3><p>Equivalencias que se muestran en la guía de tallas. */</p><pre>array (
+  &#039;Cascos&#039; =&gt; 
+  array (
+    &#039;S&#039; =&gt; &#039;55–56 cm&#039;,
+    &#039;M&#039; =&gt; &#039;57–58 cm&#039;,
+    &#039;L&#039; =&gt; &#039;59–60 cm&#039;,
+    &#039;XL&#039; =&gt; &#039;61–62 cm&#039;,
+  ),
+  &#039;Guantes&#039; =&gt; 
+  array (
+    &#039;S&#039; =&gt; &#039;8 – 8,5&#039;,
+    &#039;M&#039; =&gt; &#039;9 – 9,5&#039;,
+    &#039;L&#039; =&gt; &#039;10 – 10,5&#039;,
+    &#039;XL&#039; =&gt; &#039;11&#039;,
+  ),
+  &#039;Chaquetas&#039; =&gt; 
+  array (
+    &#039;S&#039; =&gt; &#039;46 EU&#039;,
+    &#039;M&#039; =&gt; &#039;48–50 EU&#039;,
+    &#039;L&#039; =&gt; &#039;52 EU&#039;,
+    &#039;XL&#039; =&gt; &#039;54–56 EU&#039;,
+  ),
+  &#039;Impermeable …</pre></div><div class="miembro"><h3><code>MEDIDA</code></h3><p>Medida que explica la guía de cada categoría. */</p><pre>array (
+  &#039;Cascos&#039; =&gt; &#039;Contorno de cabeza&#039;,
+  &#039;Guantes&#039; =&gt; &#039;Talla de mano&#039;,
+  &#039;Chaquetas&#039; =&gt; &#039;Talla europea&#039;,
+  &#039;Impermeables&#039; =&gt; &#039;Talla europea&#039;,
+  &#039;Botas&#039; =&gt; &#039;Talla de calzado (EU)&#039;,
+)</pre></div><h2>Métodos</h2><ul class="toc"><li><a href="#categoriaUsaTallas">categoriaUsaTallas()</a></li><li><a href="#paraCategoria">paraCategoria()</a></li><li><a href="#repartir">repartir()</a></li></ul><div class="miembro" id="categoriaUsaTallas"><h3>categoriaUsaTallas() <span class="vis publico">publico</span></h3><pre class="firma">public static function categoriaUsaTallas(?string $categoria): bool</pre><p>Indica si una categoría maneja tallas S–XL.</p><p></p><table class="tags"><tr><th>@param</th><td>string|null  $categoria  Nombre de la categoría.</td></tr><tr><th>@return</th><td>bool</td></tr></table><p class="linea">Líneas 59–62</p></div><div class="miembro" id="paraCategoria"><h3>paraCategoria() <span class="vis publico">publico</span></h3><pre class="firma">public static function paraCategoria(?string $categoria): array</pre><p>Lista de tallas que corresponden a una categoría.</p><p></p><table class="tags"><tr><th>@param</th><td>string|null  $categoria  Nombre de la categoría.</td></tr><tr><th>@return</th><td>array&lt;int, string&gt;</td></tr></table><p class="linea">Líneas 70–73</p></div><div class="miembro" id="repartir"><h3>repartir() <span class="vis publico">publico</span></h3><pre class="firma">public static function repartir(int $total): array</pre><p>Reparte un total de unidades entre las tallas S, M, L y XL (las tallas M y L reciben el doble, porque son las que más se venden).</p><p></p><table class="tags"><tr><th>@param</th><td>int  $total  Unidades a repartir.</td></tr><tr><th>@return</th><td>array&lt;string, int&gt; talla =&gt; unidades</td></tr></table><p class="linea">Líneas 82–103</p></div><footer>Generado el 02/12/2026 21:48 con tools/generar-documentacion.php a partir de los comentarios PHPDoc.</footer></main></div>
+<script>document.getElementById('filtro').addEventListener('input',function(e){var q=e.target.value.toLowerCase();document.querySelectorAll('#nav li').forEach(function(li){li.style.display=li.textContent.toLowerCase().indexOf(q)>-1?'':'none'})});</script>
+</body>
+</html>
